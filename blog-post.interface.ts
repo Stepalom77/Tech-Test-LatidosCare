@@ -8,6 +8,4 @@ export interface BlogPostInterface {
   metaDescription: string;
   metaTitle: string;
   createdAt: Date;
-  month: string;
-  year: string;
 }
